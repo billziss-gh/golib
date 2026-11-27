@@ -404,6 +404,11 @@ func (self *Editor) stdGetLine() (string, error) {
 	return line, err
 }
 
+// OnTerminal determines if the editors input and output are on a terminal.
+func (self *Editor) OnTerminal() bool {
+	return self.raw
+}
+
 // GetLine gets a line from the terminal.
 func (self *Editor) GetLine(prompt string) (string, error) {
 	if self.raw {
